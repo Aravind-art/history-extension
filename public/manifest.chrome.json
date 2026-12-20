@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Video History",
+  "version": "1.0.0",
+  "description": "A visual timeline of your video browsing history.",
+  "permissions": [
+    "history",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Video History"
+  }
+}
